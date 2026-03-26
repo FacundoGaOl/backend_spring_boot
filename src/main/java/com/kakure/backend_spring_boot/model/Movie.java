@@ -19,9 +19,8 @@ public class Movie {
     private String poster;
     private String synopsis;
 
-    public Movie(String title, int id, int year, String studio, String genre, int duration, String poster, double rating, String synopsis) {
+    public Movie(String title, int year, String studio, String genre, int duration, String poster, double rating, String synopsis) {
         this.title = title;
-        this.id = id;
         this.year = year;
         this.studio = studio;
         this.genre = genre;
