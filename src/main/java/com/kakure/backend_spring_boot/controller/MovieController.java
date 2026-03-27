@@ -3,7 +3,6 @@ package com.kakure.backend_spring_boot.controller;
 import com.kakure.backend_spring_boot.model.Movie;
 import com.kakure.backend_spring_boot.service.MovieService;
 import org.springframework.http.HttpStatus;
-import org.springframework.http.RequestEntity;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -50,7 +49,7 @@ public class MovieController {
         return new ResponseEntity<>(HttpStatus.NOT_FOUND);
     }
 
-    @PutMapping("/movies/{id")
+    @PutMapping("/movies/{id}")
     public ResponseEntity<Movie> updateMovieById(@PathVariable int id, @RequestBody Movie updatedMovie){
         try{
             Movie movie = movieService.updateMovie(id, updatedMovie);
